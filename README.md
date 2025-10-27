@@ -9,7 +9,6 @@ Esta aplicación MVP incluye tres pantallas principales:
 ### 1. Pantalla de Bienvenida (Welcome Screen)
 - Presenta la aplicación con un diseño atractivo
 - Botón "Comenzar" para navegar al formulario de inscripción
-- Degradado de colores verde
 - Ícono de billetera
 
 ### 2. Formulario de Inscripción (Registration Screen)
@@ -45,7 +44,6 @@ Esta aplicación MVP incluye tres pantallas principales:
 
 ```bash
 # Navegar al directorio del proyecto
-cd ~/Projects/Mobile/FinanceTracker
 
 # Obtener las dependencias
 flutter pub get
